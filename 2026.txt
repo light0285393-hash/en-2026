@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>恩恩的聖誕飛行奇遇 V6.0</title>
+  <meta property="og:title" content="恩恩的聖誕飛行奇遇 V6.0" />
+  <meta property="og:description" content="3D 擬真互動聖誕賀卡：陪恩恩繞樹奔跑點亮燈串、看玩具飛機升空點亮五角星、點擊禮盒領取聖經祝福與煙火！" />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg-dark: #060b19;
+      --panel-bg: rgba(10, 18, 38, 0.72);
+      --panel-border: rgba(255, 255, 255, 0.16);
+      --text-main: #f8fafc;
+      --text-muted: #cbd5e1;
+      --accent-gold: #fbbf24;
+      --accent-green: #34d399;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 20%, #101e42 0%, #060b19 72%, #03060d 100%);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      touch-action: none;
+    }
